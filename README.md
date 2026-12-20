@@ -21,7 +21,7 @@ A small DIY handheld gaming console for very light gaming. inspired by the class
 
 ## 3d image
 
-<img width="1675" height="902" alt="image" src="https://github.com/user-attachments/assets/8c1e095e-054e-40a0-85f3-f6c828127596" />
+<img width="1675" height="902" alt="image" src="https://github.com/user-attachments/assets/ee28ff47-fa7b-4a81-8966-6034cd59f99b" />
 
 
 ## Schematic
