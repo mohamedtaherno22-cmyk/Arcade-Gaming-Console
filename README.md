@@ -10,7 +10,6 @@ A small DIY handheld gaming console for very light gaming. inspired by the class
 - **Vibration Motor for  haptic feedback.**
 - **Powerful processor for smooth gaming**
 
-## BOM
 ## Bill of Materials (BOM)
 
 | Item | Qty | Supplier | Cost/item | Total Cost | Link |
@@ -27,8 +26,6 @@ A small DIY handheld gaming console for very light gaming. inspired by the class
 | Estimated Shipping | 1 | — | $0.00 | $0.00 | — |
 | **Total** | | | | **$12.77** | |
 
-*Prices are estimates and may change depending on availability and shipping costs.*
-
 ## Hardware
 
 - **ESP_32_C3_Mini:** The main microcontroller & input processor.
@@ -37,6 +34,9 @@ A small DIY handheld gaming console for very light gaming. inspired by the class
 - **4_tactile_6mm_buttons:** Another method for controls and interactions.
 - **Disk_vibration_motor:** Adds a little haptic feedback while playing.
 - **Custom_PCB:** house the components.
+
+# Firmware
+The firmware was vibecoded using Claude.
 
 ## 3d image
 
