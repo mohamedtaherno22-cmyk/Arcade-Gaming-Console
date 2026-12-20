@@ -1,0 +1,9 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+D1,D_DO-35_SOD27_P7.62mm_Horizontal,1,D,
+J1,PinHeader_1x05_P2.54mm_Vertical,1,Dual-Axis Joystick Module,
+J5,Display_128x64_096_I2C,1,OLED_SD1106,
+M2,PinHeader_1x02_P2.54mm_Vertical,1,Motor_DC,
+MCU1,ESP32-C3-SuperMini,1,esp32_C3_SuperMini,
+Q1,TO-92_Inline_Wide,1,2N2222,
+R4,R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal,1,240 ohm,
+"SW1, SW2, SW3, SW4",SW_PUSH_6mm,4,SW_Push,
