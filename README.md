@@ -1,34 +1,39 @@
-# Mini Gaming Console For Chrome Dino Game 🦖 # 
+# Arcade Gaming Console # 
 
-A small DIY handheld console inspired by the classic Google Chrome Dinosaur game!. I thought it would be fun to make a dedicated console for the game and i also plan to add other games in the future.
+A mini gaming console powered by an ESP32, designed to run Chrome's Dinosaur Game. It features a display and physical controls, all in a compact, custom-designed single-layer PCB. 
+A small DIY handheld gaming console for very light gaming. inspired by the classic Google Chrome Dinosaur game!. I thought it would be fun to make a dedicated console for the game and i also plan to add other games in the future.
 
 
 ## Features
+- **0.96_Oled_Display**
+- **Joystick & Physical Buttons**
+- **Vibration Motor for  haptic feedback.**
+- **Powerful processor for smooth gaming**
 
-Here's what I'm planning to include:
+## Hardware
 
-- **ESP32:** The main controller that handles the game and processes inputs.
-- **Display:** Shows the dinosaur, obstacles, and the rest of the game.
-- **Joystick:** Used to control the dinosaur and navigate the game.
-- **Physical buttons:** For additional controls and interactions.
-- **Vibration motor:** Adds a little haptic feedback while playing.
-- **Custom PCBs:** Two separate boards to keep the components organized.
-- **3D component layout:** A preview of how everything fits together inside the console.
+- **ESP_32_C3_Mini:** The main microcontroller & input processor.
+- **OLED_SSD:** Shows the dinosaur, obstacles, and the rest of the game.
+- **Joystick_Module:** Used to control the dinosaur and navigate the game.
+- **4_tactile_6mm_buttons:** Another method for controls and interactions.
+- **Disk_vibration_motor:** Adds a little haptic feedback while playing.
+- **Custom_PCB:** house the components.
 
 ## 3d image
 
-<img width="1675" height="895" alt="image" src="https://github.com/user-attachments/assets/b8909cf9-a580-4cec-8b57-1d17449ed063" />
+<img width="1675" height="902" alt="image" src="https://github.com/user-attachments/assets/8c1e095e-054e-40a0-85f3-f6c828127596" />
+
+
+## Schematic
+
+<img width="993" height="693" alt="image" src="https://github.com/user-attachments/assets/01e88f4f-881f-46e7-8cb3-daf4f924f4b9" />
 
 
 ## PCB
 
-I originally tried to fit everything onto one board, but I wasn't really happy with how it looked. So, I decided to split the design into two boards instead.
+<img width="1568" height="824" alt="image" src="https://github.com/user-attachments/assets/28d9adb0-3d0c-41a0-97ac-cbc3f2a270bb" />
 
-- **Controller Board:** Holds the joystick, buttons, display connections, and other components.
-- **ESP32 Board:** Contains the ESP32 and its supporting circuitry.
+<img width="1568" height="824" alt="image" src="https://github.com/user-attachments/assets/1c101fa0-2ef7-4dfe-ba6b-5b5425f17b73" />
 
-The two boards are connected using a bundle of wires and a dedicated connector.
+<img width="1568" height="824" alt="image" src="https://github.com/user-attachments/assets/71ed2796-9ad7-4f6e-af59-0027da6f17ad" />
 
-I also wanted to keep the routing as clean as possible, so I managed to route everything using just one copper layer. This should also help reduce manufacturing costs.
-
-<img width="1568" height="817" alt="image" src="https://github.com/user-attachments/assets/58ead1be-cfa2-4d0e-bb97-d11c5e794da0" />
