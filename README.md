@@ -10,6 +10,25 @@ A small DIY handheld gaming console for very light gaming. inspired by the class
 - **Vibration Motor for  haptic feedback.**
 - **Powerful processor for smooth gaming**
 
+## BOM
+## Bill of Materials (BOM)
+
+| Item | Qty | Supplier | Cost/item | Total Cost | Link |
+|---|---:|---|---:|---:|---|
+| ESP-32S 30Pin Development Board WiFi Bluetooth with New CP2102 Chip | 1 | RAM Electronics | $4.99 | $4.99 | [Link](https://www.ram-e-shop.com/shop/kit-esp32-esp32s-30pin-esp-32s-30pin-development-board-wifi-bluetooth-with-new-cp2102-chip-7433) |
+| 1N4007 General Purpose Silicon Diode 1A - 1000V | 1 | RAM Electronics | $0.01 | $0.01 | [Link](https://www.ram-electronics.com/shop/1n4007-1n4007-general-purpose-silicon-diode-1a-1000v-5635?search=diode&order=name+asc) |
+| OLED 0.96" 4-pin LCD Display Module I2C IIC Interface | 1 | Most Electronics | $3.20 | $3.20 | [Link](https://mostelectronic.com/shop/displays-lcd-7-seg-led/lcd-modules-displays-lcd-7-seg-led/0-96%e2%80%b3-oled-4pin-lcd-led-display-module-i2c-iic-communicate-white-128x64/) |
+| Mini Vibration Motor | 1 | Most Electronics | $0.40 | $0.40 | [Link](https://mostelectronic.com/shop/motors-drives-2/micro-mini-vibration-motor-dc1030%ef%bc%8812000-2500rpm%ef%bc%89/) |
+| 1k Ohm Resistor | 1 | Future Electronics | $0.01 | $0.01 | [Link](https://store.fut-electronics.com/products/resistor-1-kohm?_pos=1&_sid=ca21f1fc0&_ss=r) |
+| 2N2222 Transistor | 1 | Most Electronics | $0.01 | $0.01 | [Link](https://mostelectronic.com/shop/components/transistors/general-purpose-power-transistors/2n2222-npn/) |
+| HALJIA PS2 Game Joystick Axis Sensor Module | 1 | Amazon | $0.82 | $0.82 | [Link](https://www.amazon.eg/-/en/HALJIA-Joystick-Biaxial-Compatible-Raspberry/dp/B06Y1HB7KR/ref=sr_1_1?sr=8-1) |
+| 6 × 6mm × 5mm Momentary Tactile Push Button Switch | 4 | Amazon | $0.14 | $0.56 | [Link](https://www.amazon.eg/-/en/20Pcs-Momentary-Tactile-Button-Switch/dp/B0DRGP5733/ref=sr_1_1?sr=8-1) |
+| PCB | 1 | Metanoia | $2.76 | $2.76 | [Link](https://metanoia-eg.com/pcbfab/) |
+| Estimated Shipping | 1 | — | $0.00 | $0.00 | — |
+| **Total** | | | | **$12.77** | |
+
+*Prices are estimates and may change depending on availability and shipping costs.*
+
 ## Hardware
 
 - **ESP_32_C3_Mini:** The main microcontroller & input processor.
